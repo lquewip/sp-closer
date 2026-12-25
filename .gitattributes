@@ -1,4 +1,4 @@
 # GitHub에서 직접 내려받아도 배치 파일의 CRLF 줄바꿈을 유지한다.
 *.bat -text diff whitespace=cr-at-eol
-CloseSilverPalace.bat linguist-language=PowerShell
+SPCloser.bat linguist-language=PowerShell
 *.md text eol=lf

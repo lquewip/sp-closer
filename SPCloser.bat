@@ -22,7 +22,7 @@ if not "%result%"=="0" if "%SP_MODE%"=="close" pause
 exit /b %result%
 
 :usage
-echo Usage: CloseSilverPalace.bat [--check]
+echo Usage: SPCloser.bat [--check]
 exit /b 2
 #>
 
