@@ -4,7 +4,11 @@
 
 ## 사용법
 
-Windows 10·11에서 실버 팰리스 글로벌 PC판을 대상으로 동작합니다. ZIP을 풀고 두 배치 파일을 같은 폴더에 둔 뒤 원하는 파일을 더블클릭하세요.
+Windows 10·11용 실버 팰리스 글로벌 PC판 기준입니다.
+
+[다운로드 페이지](https://github.com/lquewip/sp-closer/releases/latest)에서 **ZIP 하나만 받으면 됩니다.** 클로저와 체커가 모두 들어 있으니 두 배치 파일을 따로 받을 필요는 없습니다. 압축을 풀고 원하는 파일을 더블클릭하세요.
+
+개별 다운로드도 가능합니다. 종료만 하려면 [SPCloser.bat](https://github.com/lquewip/sp-closer/releases/latest/download/SPCloser.bat) 하나면 됩니다. [SPCheck.bat](https://github.com/lquewip/sp-closer/releases/latest/download/SPCheck.bat)도 사용하려면 두 파일을 같은 폴더에 두세요.
 
 - `SPCheck.bat`은 종료 대상의 개수, 이름, PID와 실행 경로만 보여 줍니다.
 - `SPCloser.bat`은 게임과 런처, 관련 보조 프로세스를 강제 종료합니다.
